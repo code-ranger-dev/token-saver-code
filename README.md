@@ -36,7 +36,7 @@ import (
 Anchor call-chain minimal slice fed to the AI while it reads this material to fulfill the intent: 9,893 tokens -> 520 tokens, 94.7% reduction, 100.0% key-information retention, syntax error delta 0.
 
 ```go
-// 上下文 必带文件头
+// context: required file header
 import (
 	"internal/fmtsort"
 	"io"
@@ -100,3 +100,8 @@ Never rewrite a whole file from a slimmed excerpt. Read the complete original wh
 
 ## Free availability
 Free on all platforms; contains no per-call pricing, package fees, or third-party commercial information.
+
+## Next Steps
+
+For multiple materials in one pass with automatic method routing, use Token Slim Router.
+For picking a more economical model, use the model selection and model advisor skills from the same family.
