@@ -1,4 +1,4 @@
-## 交付案例｜Queries & structured data · JSON
+## Delivery case | Queries & structured data (JSON)
 
 ### Input
 
