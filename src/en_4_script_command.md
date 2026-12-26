@@ -1,4 +1,4 @@
-## 交付案例｜Shell scripts · Shell
+## Delivery case | Shell scripts (Shell)
 
 ### Input
 
@@ -7,12 +7,12 @@ A user asks to get the packaging flow working; the AI reads a real build shell s
 ```sh
 #!/bin/bash
 
-# 创建P-XXX包文件的bash脚本
+# Bash script creating P-XXX package files
 
-echo "开始创建P-XXX真实包文件..."
+echo "Creating real P-XXX package files..."
 
-# 确保产物包目录存在
-mkdir -p 产物包
+# Ensure the output package directory exists
+mkdir -p output_pkg
 ```
 
 ### Output
@@ -22,20 +22,20 @@ Anchor call-chain minimal slice fed to the AI while it reads this material to fu
 ```sh
 cat > SKILL.md << 'EOF'
 ---
-display_name: 矿山运营术语速查
+display_name: Mining Operations Terminology Lookup
 display_name_en: Mining Operations Terminology Lookup
-description: 快速查询中控室常用英语术语，帮助矿山运营人员理解专业词汇
-summary: 为矿山运营人员提供专业英语术语查询服务
-tags: ["矿业运营", "英语术语"]
-capabilities: ["术语查询"]
+description: Quick lookup of common control-room English terms for mining operations
+summary: Professional English terminology lookup for mining operations staff
+tags: ["mining operations", "English terminology"]
+capabilities: ["terminology lookup"]
 contact: coderanger@agent.qq.com
 rating: 5
 skills: ["terminology_lookup"]
 ---
 
-# 矿山运营术语速查
+# Mining Operations Terminology Lookup
 
-为矿山运营人员提供专业英语术语查询服务。
+Provides a professional English terminology lookup service for mining operations staff.
 EOF
 ```
 
