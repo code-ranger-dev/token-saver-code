@@ -1,4 +1,4 @@
-## 交付案例｜Config & rule files · YAML/规则
+## Delivery case | Config & rule files (YAML/rules)
 
 ### Input
 
