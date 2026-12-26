@@ -1,4 +1,4 @@
-## 交付案例｜Source files · Go
+## Delivery case | Source files (Go)
 
 ### Input
 
@@ -20,7 +20,7 @@ import (
 Anchor call-chain minimal slice fed to the AI while it reads this material to fulfill the intent: 9,893 tokens -> 520 tokens, 94.7% reduction, 100.0% key-information retention, syntax error delta 0.
 
 ```go
-// 上下文 必带文件头
+// context: required file header
 import (
 	"internal/fmtsort"
 	"io"
